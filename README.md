@@ -1,6 +1,6 @@
 # Sosa VPN — загрузки
 
-Здесь лежат только установочные файлы Sosa VPN (Android APK, Windows) и `latest.json`,
+В разделе Releases публикуются установочные файлы Sosa VPN для Android (APK arm64 и x86_64), Windows (EXE), Linux (DEB и RUN) и `latest.json`,
 по которому приложение проверяет обновления. Исходного кода здесь нет.
 
-Последняя версия: раздел **Releases** справа.
+Последняя версия: [скачать установщики](https://github.com/sosavpn/releases/releases/latest). Для ручной установки выберите файл своей платформы. Обновление этого README не выпускает новую версию приложения.
