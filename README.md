@@ -26,6 +26,16 @@ These links point to the latest stable release. For an earlier build, open [all 
 
 [Latest release notes](https://github.com/sosavpn/releases/releases/latest) &nbsp; · &nbsp; [All versions](https://github.com/sosavpn/releases/releases) &nbsp; · &nbsp; [Support](mailto:support@sosavpn.com)
 
+## Inside the app
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/sosavpn/.github/main/profile/screens/sign-in.png"><img src="https://raw.githubusercontent.com/sosavpn/.github/main/profile/screens/sign-in.png" width="31%" alt="Sign in with an access key"></a>
+  &nbsp;
+  <a href="https://raw.githubusercontent.com/sosavpn/.github/main/profile/screens/connected.png"><img src="https://raw.githubusercontent.com/sosavpn/.github/main/profile/screens/connected.png" width="31%" alt="VPN connected with automatic location selection"></a>
+  &nbsp;
+  <a href="https://raw.githubusercontent.com/sosavpn/.github/main/profile/screens/support.png"><img src="https://raw.githubusercontent.com/sosavpn/.github/main/profile/screens/support.png" width="31%" alt="In-app support and FAQ"></a>
+</p>
+
 ---
 
 <a name="ru"></a>
