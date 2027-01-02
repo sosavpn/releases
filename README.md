@@ -1,6 +1,40 @@
-# Sosa VPN — загрузки
+<p align="center">
+  <a href="https://sosavpn.com/"><img src="https://raw.githubusercontent.com/sosavpn/.github/main/profile/sosa-vpn.png" width="100%" alt="Sosa VPN — Your connection. Your privacy."></a>
+</p>
 
-Здесь лежат только установочные файлы Sosa VPN (Android APK, Windows) и `latest.json`,
-по которому приложение проверяет обновления. Исходного кода здесь нет.
+<p align="center">
+  <a href="https://sosavpn.com/"><b>Website</b></a> &nbsp; · &nbsp;
+  <a href="https://my.sosavpn.com/">My account</a> &nbsp; · &nbsp;
+  <a href="https://sosavpn.com/#faq">FAQ</a> &nbsp; · &nbsp;
+  <a href="mailto:support@sosavpn.com">Support</a>
+</p>
 
-Последняя версия: раздел **Releases** справа.
+## Downloads
+
+These links point to the latest stable release. For an earlier build, open [all releases](https://github.com/sosavpn/releases/releases).
+
+| Platform | Download | Choose this for |
+| :--- | :--- | :--- |
+| **Android** | [Universal APK](https://github.com/sosavpn/releases/releases/latest/download/sosavpn-android-universal.apk) | Android phones, tablets and TVs |
+| **Windows** | [Installer · EXE](https://github.com/sosavpn/releases/releases/latest/download/sosavpn-windows-x64.exe) | 64-bit Windows on Intel or AMD |
+| **macOS** | [Universal ZIP](https://github.com/sosavpn/releases/releases/latest/download/sosavpn-macos-universal.zip) | Apple silicon and Intel Macs |
+| **Linux** | [DEB](https://github.com/sosavpn/releases/releases/latest/download/sosavpn-linux-x64.deb) &nbsp; / &nbsp; [RUN](https://github.com/sosavpn/releases/releases/latest/download/sosavpn-linux-x64.run) | Debian or Ubuntu (DEB), other x64 distributions (RUN) |
+
+**Updating the app?** Use the built-in updater or download the installer above. `latest.json` is the update manifest, not an installer.
+
+[Latest release notes](https://github.com/sosavpn/releases/releases/latest) &nbsp; · &nbsp; [All versions](https://github.com/sosavpn/releases/releases) &nbsp; · &nbsp; [Support](mailto:support@sosavpn.com)
+
+---
+
+<a name="ru"></a>
+
+## Установка на русском
+
+- **Android** — скачайте [APK](https://github.com/sosavpn/releases/releases/latest/download/sosavpn-android-universal.apk) и откройте его на телефоне, планшете или телевизоре. Выбирать архитектуру не нужно.
+- **Windows** — запустите [установщик EXE](https://github.com/sosavpn/releases/releases/latest/download/sosavpn-windows-x64.exe) для систем x64.
+- **macOS** — распакуйте [ZIP](https://github.com/sosavpn/releases/releases/latest/download/sosavpn-macos-universal.zip) и перенесите приложение в «Программы». Архив подходит для Apple silicon и Intel.
+- **Linux x64** — для Debian и Ubuntu выберите [DEB](https://github.com/sosavpn/releases/releases/latest/download/sosavpn-linux-x64.deb), для других дистрибутивов — [RUN](https://github.com/sosavpn/releases/releases/latest/download/sosavpn-linux-x64.run).
+
+Для обновления используйте само приложение или скачайте установщик по ссылке выше. Файл `latest.json` нужен приложению, вручную скачивать его не надо.
+
+[Что нового](https://github.com/sosavpn/releases/releases/latest) &nbsp; · &nbsp; [Все версии](https://github.com/sosavpn/releases/releases) &nbsp; · &nbsp; [Помощь](https://sosavpn.com/ru/#faq) &nbsp; · &nbsp; [Написать в поддержку](mailto:support@sosavpn.com)
